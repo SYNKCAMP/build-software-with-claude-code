@@ -28,7 +28,7 @@ def get_ticket(ticket_id: str) -> dict:
     """Return one ticket by its ID, such as GH-1041."""
     ticket = tickets.get_ticket(tickets.connect(), ticket_id)
     if ticket is None:
-        raise ValueError(f"No ticket with ID {ticket_id}")
+        return {"error": f"No ticket with ID {ticket_id}"}
     return ticket
 
 
