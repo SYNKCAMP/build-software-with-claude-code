@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 .env
 data/helpdesk.db
+.claude/settings.local.json
+CLAUDE.local.md
