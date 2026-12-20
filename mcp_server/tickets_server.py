@@ -3,22 +3,23 @@
 Claude Code starts this script and talks to it over standard input and output.
 The server can only read tickets. It can't change or delete them.
 """
+
 import sys
 from pathlib import Path
 
 # Let this script import the app package from the folder above.
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from mcp.server.mcpserver import MCPServer  # noqa: E402
+from mcp.server.mcpserver import MCPServer
 
-from app import tickets  # noqa: E402
+from app import tickets
 
 server = MCPServer("helpdesk-tickets")
 
 
 @server.tool()
 def list_open_tickets() -> list[dict]:
-    """List every open help-desk ticket, oldest first."""
+    """List every open help-desk ticket."""
     return tickets.list_open(tickets.connect())
 
 

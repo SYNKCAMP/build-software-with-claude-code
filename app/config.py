@@ -1,4 +1,5 @@
 """Settings for the help-desk app."""
+
 from pathlib import Path
 
 # The folder that holds app/, data/ and tests/

@@ -20,7 +20,7 @@ A Codespace is a computer in your browser, run by GitHub. A free GitHub account 
    1. Press `c` to copy the sign-in link.
    2. Paste the link into a new browser tab and sign in with your Claude account.
    3. Copy the code the page shows.
-   4. Paste it in the terminal at "Paste code here", then press Enter.
+   4. Paste it in the terminal at "Paste code here if prompted", then press Enter.
 7. Run `python -m pytest -q`. You see `2 failed, 8 passed`. Chapter 11 fixes the 2 failures.
 
 ## When you finish for the day

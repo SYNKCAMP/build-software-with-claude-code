@@ -1,4 +1,5 @@
 """Fill the reply templates that the help desk sends to students."""
+
 from app.routing import office_for
 
 TEMPLATES = {

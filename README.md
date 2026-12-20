@@ -54,8 +54,6 @@ No laptop install allowed? Read `CODESPACE.md`.
 | `mcp_server/tickets_server.py` | An MCP server that lets Claude Code read tickets (chapter 16) |
 | `hooks/format_file.py` | A hook that formats Python files after Claude Code edits them (chapter 15) |
 | `REVIEW_CHECKLIST.md` | The checks to run before you commit |
-| `chapters/` | One folder per chapter, with its steps and screenshots |
-| `checkpoints/` | The project as it is at the end of each chapter |
 | `checkpoint.py` | Stuck? Run `python checkpoint.py 9` to copy in the end of chapter 9, then go on. |
 
 ## Undo a change
@@ -65,3 +63,5 @@ No laptop install allowed? Read `CODESPACE.md`.
 3. Run `git clean -n` to list new files. Run `git clean -f` to delete them.
 
 These commands lose any change you haven't committed.
+
+We add two more folders before the course opens: `chapters/` (steps and screenshots for each chapter) and `checkpoints/` (the project at the end of each chapter).

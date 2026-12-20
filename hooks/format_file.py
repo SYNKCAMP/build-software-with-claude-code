@@ -3,6 +3,7 @@
 Claude Code runs this script after each Edit or Write (see chapter 15).
 It sends details of the edit as JSON on standard input.
 """
+
 import json
 import subprocess
 import sys

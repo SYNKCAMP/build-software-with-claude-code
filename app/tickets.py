@@ -3,6 +3,7 @@
 The tickets live in a SQLite file, data/helpdesk.db.
 The first time the app runs, it copies data/tickets.json into that file.
 """
+
 import json
 import sqlite3
 from pathlib import Path
@@ -67,7 +68,9 @@ def get_ticket(conn, ticket_id):
 
 def list_open(conn):
     """Return every open ticket, oldest first."""
-    rows = conn.execute("SELECT * FROM tickets WHERE status = 'open' ORDER BY created, id").fetchall()
+    rows = conn.execute(
+        "SELECT * FROM tickets WHERE status = 'open' ORDER BY created, id"
+    ).fetchall()
     return [dict(row) for row in rows]
 
 

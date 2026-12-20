@@ -1,9 +1,10 @@
 """Run the help desk from the terminal.
 
-    python -m app.cli list            show every open ticket
-    python -m app.cli show GH-1041    show one ticket and its office
-    python -m app.cli reply GH-1041   print the drafted reply
+python -m app.cli list            show every open ticket
+python -m app.cli show GH-1041    show one ticket and its office
+python -m app.cli reply GH-1041   print the drafted reply
 """
+
 import sys
 
 from app import tickets
@@ -27,7 +28,9 @@ def main(args):
             print(f"No ticket with ID {args[1]}")
             return 1
         if command == "show":
-            print(f"{ticket['id']} from {ticket['name']} on {ticket['created']} ({ticket['status']})")
+            print(
+                f"{ticket['id']} from {ticket['name']} on {ticket['created']} ({ticket['status']})"
+            )
             print(f"Topic: {ticket['topic']}. Office: {office_for(ticket)}")
             print(ticket["message"])
         else:
